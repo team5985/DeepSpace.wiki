@@ -2,7 +2,7 @@
 ***
 ### Table of Contence:
 
-* Control Map
+[* Control Map](https://github.com/team5985/DeepSpace/wiki/Control-Map)
 
 
 
