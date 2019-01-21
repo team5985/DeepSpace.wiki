@@ -16,11 +16,11 @@ _HATCH MODE/BALL MODE_
 
 **Pad - Button 6 =** Begin HAB sequence
 
-**Pad - Button 11 =** EM on/off
+**Pad - Button 10 =** EM on/off
 
 **Pad - Button 9 =** Hold to raise elevators
 
-**Pad - Button 10 =** Hold to raise mantis arms
+**Pad - Button 110 =** Hold to raise mantis arms
 
 
 ***
