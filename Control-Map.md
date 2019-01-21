@@ -16,7 +16,7 @@ _HATCH MODE/BALL MODE_
 
 **Pad - Button 6 =** Begin HAB sequence
 
-**Pad - Button 8 =** EM on/off
+**Pad - Button 11 =** EM on/off
 
 **Pad - Button 9 =** Hold to raise elevators
 
