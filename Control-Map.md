@@ -42,6 +42,8 @@ _HATCH MODE/BALL MODE_
 
 **Button X =** OM Stowed (At current position)
 
+**Button A + START =** OM at cargo height (Ball only)
+
 
 **L Trigger =** Bobcat Down
 
@@ -51,5 +53,15 @@ _HATCH MODE/BALL MODE_
 
 **R Button =** Wrist Up
 
+***
+### Notes
+* To interupt Auto, Sharply move the stick
+* To interupt Vision Code, Sharply move the stick, or Press the vision button
+* When the mode is changed from ball to hatch;
+1. The intake wheels will drop
+2. The trigger will operate the intake wheels, as opposed to the pnumatic pusher
+3. The preset heights of the arm, will change from the hatch hights, to the cargo heights
 
 
+***
+_**5985 - Project Bucephalus**_
