@@ -6,8 +6,10 @@ _HATCH MODE/BALL MODE_
 
 **Trigger =** Push off hatch/Reverse intake wheels (Eject)
 **Thumb Button =** Vision Activation
-**Pad - Button 3 =** Hatch Mode
-**Pad - Button 4 =** Ball Mode
+**Pad - Button 4 =** Hatch Mode
+**Pad - Button 5 =** Ball Mode
+**Pad - Button 3 =** Push - Wrist Down, Release - Wrist Up
+**Pad - Button 8** EM on/off
 
 ***
 
@@ -24,5 +26,9 @@ _HATCH MODE/BALL MODE_
 **Button B =** OM Position Medium
 **Button Y =** OM Position High
 **Button X =** OM Stowed (At current position)
-   
+
+**L Trigger =** Bobcat Down
+**R Trigger =** Bobcat Up   
+**L Button =** Wrist Down
+**R Button =** Wrist Up
 
