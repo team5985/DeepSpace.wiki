@@ -4,7 +4,7 @@
 ## **Controls**
 _HATCH MODE/BALL MODE_
 
-**Trigger =** Push off hatch/Reverse intake wheels (Eject)
+**Trigger =** Push off hatch/Reverse intake wheels (Eject) \n
 **Thumb Button =** Vision Activation
 **Pad - Button 4 =** Hatch Mode
 **Pad - Button 5 =** Ball Mode
