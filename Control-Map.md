@@ -9,7 +9,11 @@ _HATCH MODE/BALL MODE_
 **Pad - Button 4 =** Hatch Mode
 **Pad - Button 5 =** Ball Mode
 **Pad - Button 3 =** Push - Wrist Down, Release - Wrist Up
-**Pad - Button 8** EM on/off
+**Pad - Button 6 =** Begin HAB sequence
+**Pad - Button 8 =** EM on/off
+**Pad - Button 9 =** Hold to raise elevators
+**Pad - Button 10 =** Hold to raise mantis arms
+
 
 ***
 
@@ -31,4 +35,5 @@ _HATCH MODE/BALL MODE_
 **R Trigger =** Bobcat Up   
 **L Button =** Wrist Down
 **R Button =** Wrist Up
+
 
