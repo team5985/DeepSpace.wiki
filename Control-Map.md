@@ -8,11 +8,11 @@ _HATCH MODE/BALL MODE_
 
 **Thumb Button =** Vision Activation
 
-**Pad - Button 4 =** Hatch Mode
+**Pad - Button 3 =** Hatch Mode
 
-**Pad - Button 5 =** Ball Mode
+**Pad - Button 4 =** Ball Mode
 
-**Pad - Button 3 =** Push - Wrist Down, Release - Wrist Up
+**Pad - Button 5 =** Push - Wrist Down, Release - Wrist Up
 
 **Pad - Button 6 =** Begin HAB sequence
 
