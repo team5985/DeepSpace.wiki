@@ -16,11 +16,17 @@ _HATCH MODE/BALL MODE_
 
 **Pad - Button 6 =** Begin HAB sequence
 
+**Pad - Button 7 =** Reverse Direction
+
 **Pad - Button 10 =** EM on/off
 
-**Pad - Button 9 =** Hold to raise elevators
+**Pad - Button 8 =** Hold to raise elevators
 
-**Pad - Button 110 =** Hold to raise mantis arms
+**Pad - Button 11 =** Hold to raise mantis arms
+
+**Pad - Button 9 =** ALT
+
+
 
 
 ***
@@ -61,6 +67,7 @@ _HATCH MODE/BALL MODE_
 1. The intake wheels will drop
 2. The trigger will operate the intake wheels, as opposed to the pnumatic pusher
 3. The preset heights of the arm, will change from the hatch hights, to the cargo heights
+* To lower the elevators/mantis arms, push ALT + (Corresponding Button)
 
 
 ***
