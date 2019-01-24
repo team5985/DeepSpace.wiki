@@ -51,13 +51,13 @@ _HATCH MODE/BALL MODE_
 **Button A + START =** OM at cargo height (Ball only)
 
 
-**ZL Trigger =** Bobcat Down
+**LT Trigger =** Bobcat Down
 
-**ZR Trigger =** Bobcat Up   
+**RT Trigger =** Bobcat Up   
 
-**L Button =** Wrist Down
+**L Bumper =** Wrist Down
 
-**R Button =** Wrist Up
+**R Bumper =** Wrist Up
 
 ***
 ### Notes
