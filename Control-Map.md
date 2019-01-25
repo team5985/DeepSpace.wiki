@@ -46,7 +46,7 @@ _HATCH MODE/BALL MODE_
 
 **Button Y =** OM Position High
 
-**Button X =** OM Stowed (At current position)
+**Button X =** empty
 
 **Button A + START =** OM at cargo height (Ball only)
 
