@@ -40,24 +40,24 @@ _HATCH MODE/BALL MODE_
 
 _HATCH MODE/BALL MODE_
 
-**Button A =** Object Manipulator (OM) Position Low
+**Button A =** low rocket bobcat height
 
-**Button B =** OM Position Medium
+**Button B =** mid rocket bobcat height
 
-**Button Y =** OM Position High
+**Button Y =** high rocket bobcat height
 
-**Button X =** empty
+**Button X =** cargo height
 
-**Button A + START =** OM at cargo height (Ball only)
+**Button A + START =** 
 
 
-**LT Trigger =** Bobcat Down
+**LT Trigger =** stow cargo
 
-**RT Trigger =** Bobcat Up   
+**RT Trigger =** cargo wrist 30 degrees down (from parrallel)
 
-**L Bumper =** Wrist Down
+**L Bumper =** caro wrist level (mid)
 
-**R Bumper =** Wrist Up
+**R Bumper =** cargo wrist 30 degreese Up
 
 ***
 ### Notes
