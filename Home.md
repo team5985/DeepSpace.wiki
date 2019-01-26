@@ -1,4 +1,4 @@
-__# Welcome to the Destination Deep Space code wiki!
+<h1> Welcome to the Destination Deep Space code wiki! </h1>
 ***
 ### Table of Contents:
 
