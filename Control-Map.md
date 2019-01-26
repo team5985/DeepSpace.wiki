@@ -14,7 +14,7 @@ _HATCH MODE/BALL MODE_
 
 **Pad - Button 5 =** Push - ?
 
-**Pad - Button 6 =** Begin HAB sequence
+**Pad - Button 6 =** ?
 
 **Pad - Button 7 =** Reverse Direction
 
