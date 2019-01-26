@@ -48,7 +48,7 @@ _HATCH MODE/BALL MODE_
 
 **Button X =** cargo height
 
-**Button A + START =** 
+**Button A + START =** _null_
 
 
 **LT Trigger =** stow cargo
