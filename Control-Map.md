@@ -1,4 +1,4 @@
-(<a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/19/3bbdf24ddec36e131000c9d9fc0590a2-full.jpg" border="0"/></a>)
+(<a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/19/3bbdf24ddec36e131000c9d9fc0590a2-full.jpg" border="1.5"/></a>)
 
 ***
 ## **Controls**
@@ -57,7 +57,7 @@ _HATCH MODE/BALL MODE_
 
 **L Bumper =** caro wrist level (mid)
 
-**R Bumper =** cargo wrist 30 degreese Up
+**R Bumper =** cargo wrist 30 degrees Up
 
 ***
 ### Notes
