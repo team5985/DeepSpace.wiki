@@ -1,6 +1,5 @@
 <h1> Welcome to the Destination Deep Space code wiki! </h1>
-***
-### Table of Contents:
+<h3> Table of Contents: </h3>
 
 [* Control Map](https://github.com/team5985/DeepSpace/wiki/Control-Map)
 
