@@ -51,9 +51,9 @@ _HATCH MODE/BALL MODE_
 **Button START =** shoot cargo
 
 
-**LS Left Stick = ?**
+**LS Left Stick =** ?
 
-**LR Right Stick = ?**
+**LR Right Stick =** ?
 
 **LT Trigger =** Stow cargo
 
