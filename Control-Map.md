@@ -62,6 +62,7 @@ _HATCH MODE/BALL MODE_
 **L Bumper =** cargo wrist level (mid)
 
 **R Bumper =** cargo wrist 30 degrees Up
+//add switch mode for xbox (xbox button)
 
 ***
 ### Notes
