@@ -6,6 +6,8 @@
 
 [* CAN ID List](https://github.com/team5985/DeepSpace/wiki/can-id-list)
 
+(<a href="https://github.com/team5985/DeepSpace/wiki/Pneumatic-Solenoids">* Pneumatic Solenoids</a>)
+
 
 
 
