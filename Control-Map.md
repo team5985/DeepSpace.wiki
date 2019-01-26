@@ -48,14 +48,14 @@ _HATCH MODE/BALL MODE_
 
 **Button X =** cargo height
 
-**Button A + START =** _null_
+**Button START =** shoot cargo
 
 
 **LT Trigger =** stow cargo
 
-**RT Trigger =** cargo wrist 30 degrees down (from parrallel)
+**RT Trigger =** cargo wrist 30 degrees down (from parallel)
 
-**L Bumper =** caro wrist level (mid)
+**L Bumper =** cargo wrist level (mid)
 
 **R Bumper =** cargo wrist 30 degrees Up
 
