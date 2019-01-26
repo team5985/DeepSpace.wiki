@@ -3,7 +3,7 @@
 <h2> Table of Contents: </h2>
 </strong>
 
-### [* Control Map](https://github.com/team5985/DeepSpace/wiki/Control-Map)
+[* Control Map](https://github.com/team5985/DeepSpace/wiki/Control-Map)
 
 [* CAN ID List](https://github.com/team5985/DeepSpace/wiki/can-id-list)
 
