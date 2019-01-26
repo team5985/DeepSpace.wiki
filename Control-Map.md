@@ -12,7 +12,7 @@ _HATCH MODE/BALL MODE_
 
 **Pad - Button 4 =** Ball Mode
 
-**Pad - Button 5 =** Push - Wrist Down, Release - Wrist Up
+**Pad - Button 5 =** Push - ?
 
 **Pad - Button 6 =** Begin HAB sequence
 
@@ -20,11 +20,11 @@ _HATCH MODE/BALL MODE_
 
 **Pad - Button 10 =** EM on/off
 
-**Pad - Button 8 =** Hold to raise elevators
+**Pad - Button 8 =** Climb HAB (extend elevator arms, extend mantis arms, and turn on mantis arm wheels)
 
-**Pad - Button 11 =** Hold to raise mantis arms
+**Pad - Button 11 =** Lower elevators (retract elevator, retract mantis arms and turn of wheels
 
-**Pad - Button 9 =** ALT
+**Pad - Button 9 =** alt              ?
 
 
 
