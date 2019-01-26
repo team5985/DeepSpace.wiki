@@ -18,7 +18,7 @@ _HATCH MODE/BALL MODE_
 
 **Pad - Button 7 =** Reverse Direction
 
-**Pad - Button 10 =** EM on/off
+**Pad - Button 10 =** ?
 
 **Pad - Button 8 =** Climb HAB (extend elevator arms, extend mantis arms, and turn on mantis arm wheels)
 
