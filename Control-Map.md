@@ -46,12 +46,16 @@ _HATCH MODE/BALL MODE_
 
 **Button Y =** high rocket bobcat height
 
-**Button X =** cargo height
+**Button X =** Cargo height
 
 **Button START =** shoot cargo
 
 
-**LT Trigger =** stow cargo
+**LS Left Stick = ?**
+
+**LR Right Stick = ?**
+
+**LT Trigger =** Stow cargo
 
 **RT Trigger =** cargo wrist 30 degrees down (from parallel)
 
