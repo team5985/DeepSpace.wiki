@@ -46,7 +46,7 @@ _HATCH MODE/BALL MODE_
 
 **Button Y =** high rocket bobcat height
 
-**Button X =** Cargo height
+**Button X =** Cargo height or hatch beak in or out in hatch mode
 
 **Button START =** shoot cargo
 
