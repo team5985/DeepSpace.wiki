@@ -53,7 +53,7 @@ _HATCH MODE/BALL MODE_
 
 **LS Left Stick =** ?
 
-**LR Right Stick =** ?
+**LR Right Stick =** grab cargo
 
 **LT Trigger =** Stow cargo
 
