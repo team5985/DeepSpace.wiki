@@ -55,7 +55,7 @@ _HATCH MODE/BALL MODE_
 
 **LR Right Stick =** grab cargo
 
-**LT Trigger =** Stow cargo
+**LT Trigger =** Stow cargo & bobcat
 
 **RT Trigger =** cargo wrist 30 degrees down (from parallel)
 
