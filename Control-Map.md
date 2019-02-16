@@ -50,19 +50,22 @@ _HATCH MODE/BALL MODE_
 
 **Button START =** shoot cargo
 
+**Back Button =** switch game piece mode
+
 
 **LS Left Stick =** ?
 
-**RS Right Stick =** grab cargo
+**Right Stick Flick Down =** stow bobcat
 
-**LT Trigger =** Stow cargo
+**RT Right Trigger =** grab cargo
 
-**RT Trigger =** cargo wrist 30 degrees down (from parallel)
+**D-Pad Up =** Stow cargo
 
-**L Bumper =** cargo wrist level (mid)
+**D-Pad Down =** cargo wrist 30 degrees down (from parallel)
 
-**R Bumper =** cargo wrist 30 degrees Up
-//add switch mode for xbox (xbox button)
+**D-Pad Left =** cargo wrist level (mid)
+
+**D-Pad Right =** cargo wrist 30 degrees Up
 
 ***
 ### Notes
