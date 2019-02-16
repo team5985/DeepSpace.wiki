@@ -48,7 +48,9 @@ _HATCH MODE/BALL MODE_
 
 **Button X =** Cargo height or hatch beak in or out in hatch mode
 
-**Button START =** shoot cargo
+**RT Right Trigger =** grab cargo
+
+**RB Right Bumper =** shoot cargo
 
 **Back Button =** switch game piece mode
 
@@ -56,8 +58,6 @@ _HATCH MODE/BALL MODE_
 **LS Left Stick =** ?
 
 **Right Stick Flick Down =** stow bobcat
-
-**RT Right Trigger =** grab cargo
 
 **D-Pad Up =** Stow cargo
 
